@@ -2,3 +2,10 @@ allowBuilds:
   esbuild: true
   sharp: true
   unrs-resolver: false
+overrides:
+  "hono@4": "4.13.23"
+  "@hono/node-server@2": "2.1.11"
+  "fast-uri@3": "3.1.9"
+  "body-parser@2": "2.4.0"
+  "cross-spawn@7": "7.1.2"
+  "systeminformation@5": "5.33.31"
